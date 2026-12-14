@@ -1,3 +1,5 @@
+> **Using this fork?** Start with [HOW-ANN-RUNS-THIS.md](HOW-ANN-RUNS-THIS.md): one-command setup and a free, offline CV score (`npm run score`).
+
 <div align="center">
 
 [![Resume Matcher](assets/header.png)](https://www.resumematcher.fyi)

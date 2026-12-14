@@ -11,7 +11,7 @@
 ## Installation
 
 ```bash
-npm run install    # Installs frontend (npm) + backend (uv sync)
+npm run setup      # Installs frontend (npm) + backend (uv sync), creates apps/backend/.env
 ```
 
 ## Development
@@ -53,3 +53,13 @@ cp apps/frontend/.env.sample apps/frontend/.env.local
 2. Select AI provider + enter API key
 3. Click "Test Connection"
 4. Upload your first resume!
+
+## Offline CV scoring (no API key)
+
+```bash
+npm run score   # Scores every file in my-files/cv against every file in my-files/job-ads
+```
+
+Code: `apps/backend/app/services/keyword_score.py` (scoring) and
+`apps/backend/app/cli/score.py` (CLI). Reports go to the gitignored
+`my-files/results/`. See `HOW-ANN-RUNS-THIS.md` for the user guide.

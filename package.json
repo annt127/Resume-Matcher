@@ -1,0 +1,18 @@
+{
+  "name": "resume-matcher",
+  "private": true,
+  "description": "Root helper scripts: one-command setup, start and CV scoring.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "uv --directory apps/backend run uvicorn app.main:app --reload --port 8000",
+    "dev:frontend": "npm --prefix apps/frontend run dev",
+    "score": "uv --directory apps/backend run python -m app.cli.score",
+    "test": "uv --directory apps/backend run --extra dev pytest -q && npm --prefix apps/frontend test",
+    "lint": "npm --prefix apps/frontend run lint",
+    "format": "npm --prefix apps/frontend run format"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
