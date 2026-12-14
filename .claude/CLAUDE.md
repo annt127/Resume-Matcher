@@ -82,7 +82,7 @@ Resume Matcher is an AI-powered application for tailoring resumes to job descrip
 
 ```bash
 # Install all dependencies
-npm run install
+npm run setup
 
 # Development (both servers)
 npm run dev

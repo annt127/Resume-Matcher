@@ -51,7 +51,7 @@ describe('DiffPreviewModal', () => {
   });
 
   it('shows warning banner and renders high-risk icon only for added high changes', () => {
-    const { container } = render(
+    const { baseElement } = render(
       <DiffPreviewModal
         isOpen
         onClose={vi.fn()}
@@ -63,7 +63,8 @@ describe('DiffPreviewModal', () => {
     );
 
     expect(screen.getByText('tailor.diffModal.warningTitle', { exact: false })).toBeInTheDocument();
-    const alertIcons = container.querySelectorAll('.lucide-triangle-alert');
+    // The dialog renders in a portal attached to document.body, outside `container`.
+    const alertIcons = baseElement.querySelectorAll('.lucide-triangle-alert');
     expect(alertIcons.length).toBe(2);
   });
 

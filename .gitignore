@@ -42,7 +42,8 @@ htmlcov/
 
 # Local instance or config files specific to backend
 instance/
-.env # Backend specific environment variables
+# Backend specific environment variables
+.env
 
 # Config file with API keys - NEVER COMMIT
 **/config.json
@@ -105,3 +106,11 @@ next-env.d.ts
 # Config file with API keys - NEVER COMMIT
 config.json
 **/config.json
+
+# Personal CVs, job ads and score reports - NEVER COMMIT
+# (only the README and empty-folder markers are tracked)
+my-files/**
+!my-files/
+!my-files/README.md
+!my-files/*/
+!my-files/*/.gitkeep
